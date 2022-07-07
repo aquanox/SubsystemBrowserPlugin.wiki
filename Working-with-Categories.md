@@ -1,5 +1,3 @@
-Welcome to the Subsystem Browser Plugin wiki!
-
 ## Working with Categories
 
 Plugin supports custom subsystem categories that will display in table.
