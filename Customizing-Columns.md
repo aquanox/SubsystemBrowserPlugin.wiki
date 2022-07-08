@@ -48,11 +48,13 @@ struct FSubsystemDynamicColumn_Tick : public FSubsystemDynamicColumn
 	{
 		// Configure name and header title
 		Name = TEXT("IsTickable");
-		Label = INVTEXT("Ticks?");
+		TableLabel = INVTEXT("");
+		ConfigLabel = INVTEXT("Tickable");
+		PreferredWidthRatio = 0.05f;
 	}
 
         // Define how you want to visualize the column with Slate
-	virtual TSharedPtr<SWidget> GenerateColumnWidget(TSharedRef<SSubsystemTableItem> TableRow) const override
+	virtual TSharedPtr<SWidget> GenerateColumnWidget(TSharedRef<struct ISubsystemTreeItem> Item, TSharedRef<SSubsystemTableItem> TableRow) const override
 	{
 		// Build a widget to represent value
 		return SNew(SHorizontalBox)
