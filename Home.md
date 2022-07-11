@@ -10,7 +10,7 @@ Welcome to the Subsystem Browser Plugin wiki! Check navigation on right side.
 
 > Release packages are always updated to latest marketplace release version for each engine
 
-> release/* autotags are always updated to latest release commit for each engine but git does not expect that tags change so a warning could be seen during fetch: [How to get rid of "would clobber existing tag"](https://stackoverflow.com/questions/58031165/how-to-get-rid-of-would-clobber-existing-tag)
+> release/* autotags are always updated to latest marketplace release commit for each engine but git does not expect that tags change so a warning could be seen during fetch: [How to get rid of "would clobber existing tag"](https://stackoverflow.com/questions/58031165/how-to-get-rid-of-would-clobber-existing-tag)
 
 ### Contacts 
 
