@@ -21,6 +21,7 @@ PrivateDependencyModuleNames.Add("SubsystemBrowser");
 > When using a regular game module access to editor-only types and headers has to be guarded with `#if WITH_EDITOR`
 
 ```cpp
+// Include module and common types
 #include "SubsystemBrowserModule.h"
 
 struct FMyEditorModule : public IModuleInterface
@@ -36,8 +37,9 @@ private:
 
 ```
 
-3. Declare and define the column type
+3. Implement column functionality inheriting `FSubsystemDynamicColumn`
 ```cpp
+// Include module and common types
 #include "SubsystemBrowserModule.h"
 
 // All columns inherit FSubsystemDynamicColumn
