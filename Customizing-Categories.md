@@ -50,8 +50,6 @@ void FMyEditorModule::RegisterCustomCategories()
 	SampleCategory->Name = TEXT("Sample"); 
         // Category displayed name
 	SampleCategory->Label = INVTEXT("Sample Subsystems"); 
-        // Base class of your subsystem (optional)
-	SampleCategory->SubsystemClass = UMySpecialTypeOfSubsystem::StaticClass(); 
         // Your data source
 	SampleCategory->Selector = FEnumSubsystemsDelegate::CreateStatic(&FMyEditorModule::SelectSpecialSubsystems); 
         // Where to place category in list with 0 being topmost and 1000 last
