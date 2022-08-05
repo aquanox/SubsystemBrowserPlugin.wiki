@@ -45,7 +45,7 @@ void FMyEditorModule::RegisterCustomCategories()
 	// Get a reference to Subsystem Browser module instance or load it
 	FSubsystemBrowserModule& Module = FModuleManager::LoadModuleChecked<FSubsystemBrowserModule>(TEXT("SubsystemBrowser"));
 	// Construct category
-	auto SampleCategory = MakeShared<FSubsystemCategory>();
+	auto SampleCategory = MakeShared<FSimpleSubsystemCategory>();
         // Category identifier that will be used to save settings
 	SampleCategory->Name = TEXT("Sample"); 
         // Category displayed name
