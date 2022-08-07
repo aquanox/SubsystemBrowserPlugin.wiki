@@ -56,7 +56,7 @@ struct FSubsystemDynamicColumn_Tick : public FSubsystemDynamicColumn
 	}
 
         // Define how you want to visualize the column with Slate
-	virtual TSharedPtr<SWidget> GenerateColumnWidget(TSharedRef<struct ISubsystemTreeItem> Item, TSharedRef<SSubsystemTableItem> TableRow) const override
+	virtual TSharedPtr<SWidget> GenerateColumnWidget(TSharedRef<const ISubsystemTreeItem> Item, TSharedRef<SSubsystemTableItem> TableRow) const override
 	{
 		// Build a widget to represent value
 		return SNew(SHorizontalBox)
@@ -67,11 +67,11 @@ struct FSubsystemDynamicColumn_Tick : public FSubsystemDynamicColumn
 				.ColorAndOpacity(FSlateColor::UseForeground())
 				.Image(FEditorStyle::GetBrush(TEXT("GraphEditor.Conduit_16x")))
 				.DesiredSizeOverride(FVector2d{16,16})
-				.Visibility(this, &FSubsystemDynamicColumn_Tick::ExtractIsTickable, TableRow->Item)
+				.Visibility(this, &FSubsystemDynamicColumn_Tick::ExtractIsTickable, Item)
 			];
 	}
 private:
-	EVisibility ExtractIsTickable(TSharedPtr<ISubsystemTreeItem> Item) const
+	EVisibility ExtractIsTickable(TSharedPtr<const ISubsystemTreeItem> Item) const
 	{
 		auto* Subsystem = Item->GetAsSubsystemDescriptor();
 		return Subsystem && Subsystem->Class.IsValid() && Subsystem->Class->IsChildOf(UTickableWorldSubsystem::StaticClass())
