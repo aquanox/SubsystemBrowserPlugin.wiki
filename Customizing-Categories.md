@@ -23,48 +23,55 @@ PrivateDependencyModuleNames.Add("SubsystemBrowser");
 ```cpp
 #include "SubsystemBrowserModule.h"
 
+void RegisterSubsystemCategoryCustomizations();
+
 struct FMyEditorModule : public IModuleInterface
 {
        virtual void StartupModule() override
-       { 
-           RegisterCustomCategories();// Call it on startup
+       {   // Call it on startup of your editor module
+           RegisterSubsystemCategoryCustomizations();
        }
-
-private:
-       void RegisterCustomCategories();
-       static void SelectSpecialSubsystems(UWorld* InContext, TArray<UObject*>& OutData);
 };
 
 ```
 
-3. Define a function that will create and register category
+3. Define class that will represent category
 
 ```cpp
-void FMyEditorModule::RegisterCustomCategories()
+struct FSubsystemCategory_Game : public FSubsystemCategory
 {
-	// Get a reference to Subsystem Browser module instance or load it
-	FSubsystemBrowserModule& Module = FModuleManager::LoadModuleChecked<FSubsystemBrowserModule>(TEXT("SubsystemBrowser"));
-	// Construct category
-	auto SampleCategory = MakeShared<FSimpleSubsystemCategory>();
-        // Category identifier that will be used to save settings
-	SampleCategory->Name = TEXT("Sample"); 
-        // Category displayed name
-	SampleCategory->Label = INVTEXT("Sample Subsystems"); 
-        // Your data source
-	SampleCategory->Selector = FEnumSubsystemsDelegate::CreateStatic(&FMyEditorModule::SelectSpecialSubsystems); 
-        // Where to place category in list with 0 being topmost and 1000 last
-	SampleCategory->SortOrder = 50; 
-	// Register category in module
-	Module.RegisterCategory(SampleCategory);
-}
+	FSubsystemCategory_Game()
+	{
+                // Configure display
+		Name = TEXT("GameCategory");
+		Label = INVTEXT("Game Subsystems");
+		SortOrder = 50;
+	}
+
+        // Show category by default 
+	virtual bool IsVisibleByDefault() const override { return true; }
+        // Here is your subsystem selection logic 
+	virtual void Select(UWorld* InContext, TArray<UObject*>& OutData) const override
+	{
+                
+		for(UGameSubsystemClass* const  Instance: TObjectRange<UGameSubsystemClass>())
+		{
+			if (Instance->GetWorld() == InContext || !InContext)
+			{
+				OutData.Add(Instance);
+			}
+		}
+	}
+};
 ```
 
-4. Define a function that will enumerate subsystems
+4. Register custom category in plugin
 
 ```cpp
-void FMyEditorModule::SelectSpecialSubsystems(UWorld* InContext, TArray<UObject*>& OutData)
+void RegisterSubsystemCategoryCustomizations()
 {
-	// Your code here to select subsystems matching some conditions and add them to OutData
+	FSubsystemBrowserModule& Module = FModuleManager::LoadModuleChecked<FSubsystemBrowserModule>(TEXT("SubsystemBrowser"));
+	Module.RegisterCategory<FSubsystemCategory_Game>();
 }
 ```
 5. Enjoy working with subsystems
