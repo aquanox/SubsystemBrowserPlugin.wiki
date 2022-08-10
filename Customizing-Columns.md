@@ -71,7 +71,7 @@ struct FSubsystemDynamicColumn_Tick : public FSubsystemDynamicColumn
 			];
 	}
 private:
-	EVisibility ExtractIsTickable(TSharedPtr<const ISubsystemTreeItem> Item) const
+	EVisibility ExtractIsTickable(TSharedRef<const ISubsystemTreeItem> Item) const
 	{
 		auto* Subsystem = Item->GetAsSubsystemDescriptor();
 		return Subsystem && Subsystem->Class.IsValid() && Subsystem->Class->IsChildOf(UTickableWorldSubsystem::StaticClass())
