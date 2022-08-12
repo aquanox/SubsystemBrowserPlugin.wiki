@@ -1,6 +1,6 @@
 Plugin supports customizing tooltips for table items.
 
-## Customizing tooltips
+To customize tooltip generation follow these steps:
 
 1. Add `SubsystemBrowser` module dependency in Build.cs
 
