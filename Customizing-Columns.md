@@ -1,6 +1,6 @@
 Plugin supports adding custom columns to visualize some properties of subsystem. 
 
-For example if you want to add an icon to visualize if subsystem is a tickable:
+To create a custom column type that has an icon to visualize if subsystem is a tickable:
 
 1. Add `SubsystemBrowser` module dependency in Build.cs
 
