@@ -1,7 +1,5 @@
 Plugin supports custom subsystem categories that will display in table.
 
-## Creating category
-
 For example if you want to create a separate category for your special subsystems:
 
 1. Add `SubsystemBrowser` module dependency in Build.cs
