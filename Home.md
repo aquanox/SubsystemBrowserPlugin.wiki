@@ -9,6 +9,21 @@ Check [Programming Subsystems](https://docs.unrealengine.com/4.27/en-US/Programm
 
 The Subsystem Browser Plugin provides a dedicated panel to display which subsystems currently active in world along with ability to view and edit their properties (and even invoke functions!).
 
+## Installation
+
+There are several ways to install the plugin: from Marketplace and from GitHub.
+
+### From  Unreal Engine Marketplace
+1. Find plugin in Marketplace under `Code Plugins` category: `Subsystem Browser Plugin`
+2. Click on `Download`, launcher would download it for you to specified engine
+3. Activate plugin in editor `Plugins` menu
+
+### From Github
+
+1. Download an archive from `Releases` page (Marketplace version) or from `Clone -> Download ZIP` menu (Latest development version)
+2. Unpack the contents into "YourProjectFolder/Plugins/SubsystemBrowserPlugin" (create if missing)
+3. Activate plugin in editor `Plugins` menu
+
 ## Tips & Tricks
 
 ### CallInEditor functions
