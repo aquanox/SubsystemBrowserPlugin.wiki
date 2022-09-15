@@ -44,7 +44,8 @@ public:
 ### Config Export
 
 If your subsystem has `config` properties you can export their data into associated `ini` file by using `Export to Defaults` context menu action.
-Additionally instead of modifying files you can export `ini section` into clipboard by using `Export Modified` or `Export All` context menu actions.
+
+Or instead of modifying default files you can export `ini section` into clipboard by using `Export Modified` or `Export All` context menu actions.
 
 
 ## Notes
