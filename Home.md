@@ -13,8 +13,8 @@ The Subsystem Browser Plugin provides a dedicated panel to display which subsyst
 
 There are several ways to install the plugin: from Marketplace and from GitHub.
 
-### From  Unreal Engine Marketplace
-1. Find plugin in Marketplace under `Code Plugins` category: `Subsystem Browser Plugin`
+### From Marketplace
+1. Find plugin in  Unreal Engine  Marketplace under `Code Plugins` category: `Subsystem Browser Plugin`
 2. Click on `Download`, launcher would download it for you to specified engine
 3. Activate plugin in editor `Plugins` menu
 
