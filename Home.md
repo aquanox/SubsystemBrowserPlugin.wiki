@@ -47,6 +47,18 @@ If your subsystem class has `Config` and `DefaultConfig` specifiers you can expo
 
 With only `Config` flag you can export `ini section` to clipboard by using `Export Modified` or `Export All` context menu actions.
 
+```cpp
+UCLASS(Config=Game, DefaultConfig)
+class UMySubsystem : public UWorldSubsystem
+{
+   GENERATED_BODY()
+public:
+   UPROPERTY(Config, BlueprintReadOnly)
+   int32 NumActorsToSpawn = 0;
+   UPROPERTY(Config, BlueprintReadOnly)
+   TSoftClasPtr<AActor> ActorClassToSpawn;
+}
+```
 
 ## Notes
 
