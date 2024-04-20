@@ -69,4 +69,4 @@ public:
 
 ## Contacts 
 
-You can find me on twitter @AquanoxTV or Unreal Slackers Discord (Not for support, use GitHub Issues for that)
+You can find me on twitter @AquanoxTV or `Unreal Source` Discord #cpp channel
