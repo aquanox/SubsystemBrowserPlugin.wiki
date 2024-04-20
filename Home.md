@@ -22,7 +22,7 @@ There are several ways to install the plugin: from Marketplace and from GitHub.
 ### From Github
 
 1. Download source code archive
-* Latest development version: From `Clone -> Download ZIP` menu.
+* Latest development version: From main page `Clone -> Download ZIP` menu.
 * Marketplace version (may be a bit out of date): From `Releases` page.
 2. Unpack the contents into "YourProjectFolder/Plugins/SubsystemBrowserPlugin" (create if missing)
 3. Activate plugin in editor `Plugins` menu
