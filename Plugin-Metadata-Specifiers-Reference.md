@@ -1,5 +1,7 @@
 Plugin supports various metadata specifiers.
 
+## Subsystem Browser
+
 ### SBColor (FLinearColor)
 
 Specify color for item in Subsystem Browser Panel when `Enable Coloring` option is On.
@@ -24,6 +26,8 @@ Examples:
 * Text: `UCLASS(meta=(SBOwnerName ="My Uber Subsystem"))` (will use text value)
 * Function: `UCLASS(meta=(SBOwnerName ="GetSubsystemTooltip"))` (will call function with specified name)
 * Property: `UCLASS(meta=(SBOwnerName ="SubsystemTooltipDesc"))` (will read property with specified name)
+
+## Subsystem Settings
 
 ### SBSection (String)
 
