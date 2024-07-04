@@ -8,7 +8,9 @@ Subsystems provide an easy way to extend engine functionality and implement new 
 
 Check [Programming Subsystems](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Subsystems/) article or [this presentation slides](https://conoscerelinux.org/wp-content/uploads/2019/11/Mischitelli-Slides-Nov2019.pdf) if you haven't tried them yet.
 
-The `Subsystem Browser Plugin` provides a dedicated panel to display active subsystems and provides ability to edit their properties and invoke `CallInEditor` functions.
+Plugin provides a dedicated `Subsystem Browser` panel to display active subsystems with property editor.
+
+The new `Subsystem Settings` panel provides an easy way to interact with Config properties in Subsystem-derived classes without need to create a standalone `UDeveloperSettings` class.
 
 ## Installation
 
