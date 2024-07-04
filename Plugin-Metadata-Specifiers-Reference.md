@@ -1,6 +1,6 @@
 Plugin supports various metadata specifiers.
 
-## Subsystem Browser
+## Subsystem Browser Panel
 
 ### SBColor (FLinearColor)
 
@@ -27,7 +27,7 @@ Examples:
 * Function: `UCLASS(meta=(SBOwnerName ="GetSubsystemTooltip"))` (will call function with specified name)
 * Property: `UCLASS(meta=(SBOwnerName ="SubsystemTooltipDesc"))` (will read property with specified name)
 
-## Subsystem Settings
+## Subsystem Settings Panel
 
 ### SBSection (String)
 
