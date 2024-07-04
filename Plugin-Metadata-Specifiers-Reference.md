@@ -1,5 +1,7 @@
 Plugin supports various metadata specifiers.
 
+Some examples can be found [here](Source/SubsystemBrowserTests/SubsystemBrowserTestSubsystem.h).
+
 ## Subsystem Browser Panel
 
 ### SBColor (FLinearColor)
