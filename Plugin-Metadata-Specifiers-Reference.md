@@ -46,3 +46,7 @@ Specify Section Description for Subsystem displayed within Subsystem Settings Pa
 Default is Class::GetTooltipText
 
 Example: `UCLASS(meta=(SBSectionDesc = "Specifies date time settings within game world"))`
+
+### SBHidden (Flag)
+
+Hides property from displaying in Details View.
