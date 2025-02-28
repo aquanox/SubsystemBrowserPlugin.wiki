@@ -35,7 +35,7 @@ Hides property from displaying in Details View.
 
 ### SBGetSubobjects (Function)
 
-Name of a member UFUNCTION within class that will supply list of objects that will be shown in panel as child nodes of subsystem.
+Name of a member UFUNCTION within class that will supply list of objects shown as child nodes of subsystem in browser panel.
 
 Examples: 
 ```
