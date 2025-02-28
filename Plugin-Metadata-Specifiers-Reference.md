@@ -33,6 +33,23 @@ Examples:
 
 Hides property from displaying in Details View.
 
+### SBGetSubobjects (Function)
+
+Name of a member UFUNCTION within class that will supply list of objects that will be shown in panel as child nodes of subsystem.
+
+Examples: 
+```
+UCLASS(meta=(SBGetSubobjects="GetNestedObjects"))
+
+
+UFUNCTION()
+TArray<UObject*> GetNestedObjects() const;
+```
+
+### SBAutoGetSubobjects
+
+Collect and display any non-hidden direct subobject of a subsystem instance as child node.
+
 
 ## Subsystem Settings Panel
 
