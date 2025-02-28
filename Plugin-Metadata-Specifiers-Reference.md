@@ -46,7 +46,7 @@ UFUNCTION()
 TArray<UObject*> GetNestedObjects() const;
 ```
 
-### SBAutoGetSubobjects
+### SBAutoGetSubobjects (Flag)
 
 Collect and display any non-hidden direct subobject of a subsystem instance as child node.
 
