@@ -4,11 +4,15 @@ Some examples can be found [here](Source/SubsystemBrowserTests/SubsystemBrowserT
 
 ## Subsystem Browser Panel
 
-### SBColor (FLinearColor)
+### SBColor (String)
 
 Specify color for item in Subsystem Browser Panel when `Enable Coloring` option is On.
+Color value can be either an export string, hex code, common name or a configurable value from settings.
 
-Example: `UCLASS(meta=(SBColor="(R=128, G=128, B=0)"))`
+Examples:
+- `UCLASS(meta=(SBColor="(R=128, G=128, B=0)"))`
+- `UCLASS(meta=(SBColor="#ff0000"))`
+- `UCLASS(meta=(SBColor="green"))`
 
 ### SBTooltip (Auto Type)
 
@@ -33,7 +37,7 @@ Examples:
 
 Hides property from displaying in Details View.
 
-### SBGetSubobjects (Function)
+### SBGetSubobjects (Auto)
 
 Name of a member UFUNCTION within class that will supply list of objects shown as child nodes of subsystem in browser panel.
 
@@ -41,14 +45,19 @@ Examples:
 ```
 UCLASS(meta=(SBGetSubobjects="GetNestedObjects"))
 
-
 UFUNCTION()
 TArray<UObject*> GetNestedObjects() const;
 ```
 
-### SBAutoGetSubobjects (Flag)
+`SBGetSubobjects=auto` would collect search for any member uproperty or a subobject with `SBSubobject` meta specifier.
 
-Collect and display any non-hidden direct subobject of a subsystem instance as child node.
+```
+UCLASS(meta=(SBGetSubobjects="auto"))
+// select by property
+UPROPERTY(meta=(SBSubobject))
+TObjectPtr<UMyHelper> HelperObject;
+```
+
 
 
 ## Subsystem Settings Panel
