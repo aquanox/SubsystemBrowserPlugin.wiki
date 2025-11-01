@@ -16,12 +16,12 @@ The new `Subsystem Settings` panel provides an easy way to interact with Config 
 
 There are several ways to install the plugin: from Marketplace and from GitHub.
 
-### From Marketplace
+### From Marketplace / Fab
 1. Get plugin on FAB: https://www.fab.com/listings/b557270d-b692-4261-bda8-6a8e469a6249
 2. Click on `Download`, launcher would download it for you to specified engine
 3. Activate plugin in editor `Plugins` menu
 
-### From Github
+### From GitHub
 
 1. Download source code archive
 * Latest development version: From main page `Clone -> Download ZIP` menu.
