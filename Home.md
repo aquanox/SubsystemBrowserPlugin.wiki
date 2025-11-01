@@ -33,9 +33,9 @@ There are several ways to install the plugin: from Marketplace and from GitHub.
 
 ### User Function Calls
 
-Function with `CallInEditor` specifier creates a clickable button in details view that will execute a function.
+Function with `CallInEditor` specifier creates a clickable button in details view that will call it.
 
-Function with `SBQuickAction` specifier creates a menu item in subsystem context menu to execute a function.
+Function with `SBQuickAction` specifier creates an item in context menu of subsystem that will call it.
 
 ```cpp
 // A trivial subsystem class
