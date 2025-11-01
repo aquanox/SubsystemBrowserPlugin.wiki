@@ -10,7 +10,7 @@ Check [Programming Subsystems](https://dev.epicgames.com/documentation/en-us/unr
 
 Plugin provides a dedicated `Subsystem Browser` panel to display active subsystems with property editor.
 
-The new `Subsystem Settings` panel provides an easy way to interact with Config properties in Subsystem-derived classes without need to create a standalone `UDeveloperSettings` class.
+`Subsystem Settings` panel provides an easy way to interact with Config properties in Subsystem-derived classes without need to create a standalone `UDeveloperSettings` class.
 
 ## Installation
 
@@ -51,7 +51,7 @@ public:
    UFUNCTION(CallInEditor, Category=Debug)
    void DrawDebugInfo();
 
-   // Add a basic "Quick Action" function
+   // Add "Quick Action" function
    // 
    // Will be accessible from context menu on subsystem
    UFUNCTION(meta=(SBQuickAction), Category=Stats)
