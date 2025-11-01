@@ -46,7 +46,7 @@ class UMySubsystem : public UWorldSubsystem
 public:
    // Add a basic "Call In Editor" function that will be visible in Details View and callable on any instance.
    //
-   // IMPORTANT NOTE: Will be visible BUT not work in UE 5.5 and newer when viewing archetypes (including CDO), for example in Settings
+   // NOTE: Will be visible BUT not work in UE 5.5+ when viewing archetypes (including CDO), for example in Subsystem Settings
    // see https://github.com/EpicGames/UnrealEngine/commit/74d38ba7a6fc2c78133827c31da65d4e9f3d2926
    UFUNCTION(CallInEditor, Category=Debug)
    void DrawDebugInfo();
