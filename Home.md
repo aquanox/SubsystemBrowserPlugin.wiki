@@ -29,7 +29,7 @@ There are several ways to install the plugin: from Marketplace and from GitHub.
 2. Unpack the contents into "YourProjectFolder/Plugins/SubsystemBrowserPlugin" (create if missing)
 3. Activate plugin in editor `Plugins` menu
 
-## Tips & Tricks
+## Features
 
 ### User Function Calls
 
