@@ -38,20 +38,28 @@ Function with `CallInEditor` specifier creates a clickable button in details vie
 Function with `SBQuickAction` specifier creates a menu item in subsystem context menu to execute a function.
 
 ```cpp
+// A trivial subsystem class
 UCLASS()
 class UMySubsystem : public UWorldSubsystem
 {
    GENERATED_BODY()
 public:
+   // Add a basic "Call In Editor" function that will be visible in Details View and callable on any instance.
+   //
+   // IMPORTANT NOTE: Will be visible BUT not work in UE 5.5 and newer when viewing archetypes (including CDO), for example in Settings
+   // see https://github.com/EpicGames/UnrealEngine/commit/74d38ba7a6fc2c78133827c31da65d4e9f3d2926
    UFUNCTION(CallInEditor, Category=Debug)
-   void DrawDebugInfo() { /* implement something */ }
+   void DrawDebugInfo();
 
-   UFUNCTION(meta=(SBQuickAction))
-   void ResetStats() { /* implement something */ }
+   // Add a basic "Quick Action" function
+   // 
+   // Will be accessible from context menu on subsystem
+   UFUNCTION(meta=(SBQuickAction), Category=Stats)
+   void ResetStats();
 }
 ```
 
-### Subsystem Config
+### Subsystem Settings
 
 `Subsystem Settings` feature allows viewing and editing subsystem configs in a similar way to `Developer Settings`.
 
