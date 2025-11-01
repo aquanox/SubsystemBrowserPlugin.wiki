@@ -51,9 +51,9 @@ public:
    UFUNCTION(meta=(SBQuickAction), Category=Stats)
    void ResetStats();
 
-   // Add "Call In Editor" function that will be accessible from Subsystem Details on instance.
+   // Add "Call In Editor" function that will be accessible in Details View when viewing subsystem.
    //
-   // NOTE: Will be visible BUT not work in UE 5.5+ in Subsystem Settings (Settings display Class Default Object)
+   // NOTE: will be visible but not work in UE 5.5+ in Subsystem Settings (Settings display Class Default Object)
    // cause https://github.com/EpicGames/UnrealEngine/commit/74d38ba7a6fc2c78133827c31da65d4e9f3d2926
    UFUNCTION(CallInEditor, Category=Debug)
    void DrawDebugInfo();
