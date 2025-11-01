@@ -51,13 +51,11 @@ public:
 }
 ```
 
-### Config Export (Legacy)
+### Subsystem Config
 
-> `Subsystem Settings` feature allows viewing and editing subsystem configs in a similar way to `UDeveloperSettings`.
+`Subsystem Settings` feature allows viewing and editing subsystem configs in a similar way to `Developer Settings`.
 
-If your subsystem class has `Config` and `DefaultConfig` specifiers you can export their data into associated `ini` file by using `Export to Defaults` context menu action.
-
-With only `Config` flag you can export `ini section` to clipboard by using `Export Modified` or `Export All` context menu actions.
+If your subsystem class has `Config` you can view it in a similar way within Subsystem Settings panel.
 
 ```cpp
 UCLASS(Config=Game, DefaultConfig)
@@ -65,9 +63,9 @@ class UMySubsystem : public UWorldSubsystem
 {
    GENERATED_BODY()
 public:
-   UPROPERTY(Config, BlueprintReadOnly)
+   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly)
    int32 NumActorsToSpawn = 0;
-   UPROPERTY(Config, BlueprintReadOnly)
+   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly)
    TSoftClasPtr<AActor> ActorClassToSpawn;
 }
 ```
