@@ -63,9 +63,18 @@ class UMySubsystem : public UWorldSubsystem
 {
    GENERATED_BODY()
 public:
-   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly)
+   // A helper function if you need to access defaults
+   UFUNCTION(BlueprintPure, Category="MyGame|Misc")
+   static UMySubsystem* GetMySubsystemDefaults() { return GetDefault<ThisClass>(); }
+protected:
+   // Config - marks property to be configurable
+   // EditAnywhere - marks property to be editable and shown in DetailsView
+   // Blueprint[ReadOnly|ReadWrite] - if you want access property in blueprint graph
+   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category=General)
    int32 NumActorsToSpawn = 0;
-   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly)
+
+   // Referencing assets has same rules as UDeveloperSettings
+   UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category=General)
    TSoftClasPtr<AActor> ActorClassToSpawn;
 }
 ```
