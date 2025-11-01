@@ -31,9 +31,11 @@ There are several ways to install the plugin: from Marketplace and from GitHub.
 
 ## Tips & Tricks
 
-### CallInEditor functions
+### User Function Calls
 
-CallInEditor functions are supported which means you can make a clickable button in details view that will execute a function in editor.
+Function with `CallInEditor` specifier creates a clickable button in details view that will execute a function.
+
+Function with `SBQuickAction` specifier creates a menu item in subsystem context menu to execute a function.
 
 ```cpp
 UCLASS()
@@ -43,10 +45,15 @@ class UMySubsystem : public UWorldSubsystem
 public:
    UFUNCTION(CallInEditor, Category=Debug)
    void DrawDebugInfo() { /* implement something */ }
+
+   UFUNCTION(meta=(SBQuickAction))
+   void ResetStats() { /* implement something */ }
 }
 ```
 
-### Config Export
+### Config Export (Legacy)
+
+> `Subsystem Settings` feature allows viewing and editing subsystem configs in a similar way to `UDeveloperSettings`.
 
 If your subsystem class has `Config` and `DefaultConfig` specifiers you can export their data into associated `ini` file by using `Export to Defaults` context menu action.
 
@@ -71,4 +78,4 @@ public:
 
 ## Contacts 
 
-You can find me on twitter @AquanoxTV or `Unreal Source` Discord #cpp channel
+You can find me on twitter @AquanoxTV or `Unreal Source` Discord #cpp or #programmers-hangout channel.
