@@ -17,7 +17,7 @@ The new `Subsystem Settings` panel provides an easy way to interact with Config 
 There are several ways to install the plugin: from Marketplace and from GitHub.
 
 ### From Marketplace
-1. Find plugin in  Unreal Engine  Marketplace under `Code Plugins` category: `Subsystem Browser Plugin`
+1. Get plugin on FAB: https://www.fab.com/listings/b557270d-b692-4261-bda8-6a8e469a6249
 2. Click on `Download`, launcher would download it for you to specified engine
 3. Activate plugin in editor `Plugins` menu
 
