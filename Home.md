@@ -6,7 +6,7 @@ Welcome to the Subsystem Browser Plugin wiki! Check navigation on right side.
 
 Subsystems provide an easy way to extend engine functionality and implement new features.
 
-Check [Programming Subsystems](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Subsystems/) article or [this presentation slides](https://conoscerelinux.org/wp-content/uploads/2019/11/Mischitelli-Slides-Nov2019.pdf) if you haven't tried them yet.
+Check [Programming Subsystems](https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-subsystems) article or [this presentation slides](https://conoscerelinux.org/wp-content/uploads/2019/11/Mischitelli-Slides-Nov2019.pdf) if you haven't tried them yet.
 
 Plugin provides a dedicated `Subsystem Browser` panel to display active subsystems with property editor.
 
@@ -58,7 +58,10 @@ public:
 If your subsystem class has `Config` you can view it in a similar way within Subsystem Settings panel.
 
 ```cpp
-UCLASS(Config=Game, DefaultConfig)
+// Config is required to mark class configurable
+// DefaultConfig to store settings in DefaultGame.ini
+// Display of subsystem within settings panel can be changed with `SBSection` `SBSectionDesc` specifiers.
+UCLASS(Config=Game, DefaultConfig, meta=(SBSectionDesc="My Subsystem Description"))
 class UMySubsystem : public UWorldSubsystem
 {
    GENERATED_BODY()
