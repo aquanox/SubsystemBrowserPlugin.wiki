@@ -76,7 +76,7 @@ class UMySubsystem : public UWorldSubsystem
 public:
    // A helper function if you need to access defaults
    UFUNCTION(BlueprintPure, Category="MyGame|Misc")
-   static UMySubsystem* GetMySubsystemDefaults() { return GetDefault<ThisClass>(); }
+   static const UMySubsystem* GetMySubsystemDefaults() { return GetDefault<ThisClass>(); }
 protected:
    // Config - marks property to be configurable
    // EditAnywhere - marks property to be editable and shown in DetailsView
