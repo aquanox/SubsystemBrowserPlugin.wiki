@@ -61,6 +61,8 @@ public:
 }
 ```
 
+![UE5-QuickActions](https://github.com/aquanox/SubsystemBrowserPlugin/blob/main/Images/UE5-QuickActions.png)
+
 ### Subsystem Settings
 
 `Subsystem Settings` feature allows viewing and editing subsystem configs in a similar way to `Developer Settings`.
@@ -72,13 +74,9 @@ If your subsystem class has `Config` you can view it in a similar way within Sub
 // DefaultConfig to store settings in DefaultGame.ini
 // Display of subsystem within settings panel can be changed with `SBSection` `SBSectionDesc` specifiers.
 UCLASS(Config=Game, DefaultConfig, meta=(SBSectionDesc="My Subsystem Description"))
-class UMySubsystem : public UWorldSubsystem
+class USampleSubsystem : public UWorldSubsystem
 {
    GENERATED_BODY()
-public:
-   // A helper function if you need to access defaults
-   UFUNCTION(BlueprintPure, Category="MyGame|Misc")
-   static const UMySubsystem* GetMySubsystemDefaults() { return GetDefault<ThisClass>(); }
 protected:
    // Config - marks property to be configurable
    // EditAnywhere - marks property to be editable and shown in DetailsView
@@ -91,6 +89,8 @@ protected:
    TSoftClasPtr<AActor> ActorClassToSpawn;
 }
 ```
+![UE5-SubsystemSettings.png](https://github.com/aquanox/SubsystemBrowserPlugin/blob/main/Images/UE5-SubsystemSettings.png)
+
 
 ## Notes
 
